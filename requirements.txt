@@ -1,0 +1,6 @@
+requests # clients for ollama
+
+jupyterlab
+jupyter-ai[jupyternaut]
+
+openai # client for vllm
